@@ -9,6 +9,8 @@ import Haslo from "./components/formularze/Haslo";
 import Logowanie from "./components/formularze/Logowanie";
 import Ternary from "./components/inne/Ternary";
 import Aktualizacja from "./components/inne/Aktualizacja";
+import Studenci from "./components/studenci/Studenci";
+import StudentManager from "./components/studenci/StudentManager";
 
 function App() {
   return (
@@ -32,7 +34,9 @@ function App() {
       <ExcerciseTitle excerciseNumber={4.2}></ExcerciseTitle>
       <Aktualizacja></Aktualizacja>
       <ExcerciseTitle excerciseNumber={5.1}></ExcerciseTitle>
-      
+      <Studenci></Studenci>
+      <ExcerciseTitle excerciseNumber={5.2}></ExcerciseTitle>
+      <StudentManager></StudentManager>
     </>
   );
 }
