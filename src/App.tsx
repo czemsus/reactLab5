@@ -2,16 +2,37 @@ import { useState } from "react";
 import Koszyk from "./components/koszyk/Koszyk";
 import ExcerciseTitle from "./components/ExcerciseTitle";
 import NowyKoszyk from "./components/koszyk/NowyKoszyk";
+import Licznik from "./components/liczniki/Licznik";
+import NowyLicznik from "./components/liczniki/NowyLicznik";
+import Formularz from "./components/formularze/Formularz";
+import Haslo from "./components/formularze/Haslo";
+import Logowanie from "./components/formularze/Logowanie";
+import Ternary from "./components/inne/Ternary";
+import Aktualizacja from "./components/inne/Aktualizacja";
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
     <>
       <ExcerciseTitle excerciseNumber={1.1}></ExcerciseTitle>
       <Koszyk></Koszyk>
       <ExcerciseTitle excerciseNumber={1.2}></ExcerciseTitle>
       <NowyKoszyk></NowyKoszyk>
+      <ExcerciseTitle excerciseNumber={2.1}></ExcerciseTitle>
+      <Licznik></Licznik>
+      <ExcerciseTitle excerciseNumber={2.2}></ExcerciseTitle>
+      <NowyLicznik></NowyLicznik>
+      <ExcerciseTitle excerciseNumber={3.1}></ExcerciseTitle>
+      <Formularz></Formularz>
+      <ExcerciseTitle excerciseNumber={3.2}></ExcerciseTitle>
+      <Haslo></Haslo>
+      <ExcerciseTitle excerciseNumber={3.3}></ExcerciseTitle>
+      <Logowanie></Logowanie>
+      <ExcerciseTitle excerciseNumber={4.1}></ExcerciseTitle>
+      <Ternary></Ternary>
+      <ExcerciseTitle excerciseNumber={4.2}></ExcerciseTitle>
+      <Aktualizacja></Aktualizacja>
+      <ExcerciseTitle excerciseNumber={5.1}></ExcerciseTitle>
+      
     </>
   );
 }

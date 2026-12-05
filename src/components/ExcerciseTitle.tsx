@@ -4,6 +4,6 @@ interface ExcerciseTitleProps {
 
 export default function ExcerciseTitle({
   excerciseNumber,
-}: ExcerciseTitleProps): React.JSX.Element {
+}: ExcerciseTitleProps) {
   return <h1>Zadanie {excerciseNumber}</h1>;
 }
