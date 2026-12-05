@@ -1,4 +1,3 @@
-import { useState } from "react";
 import Koszyk from "./components/koszyk/Koszyk";
 import ExcerciseTitle from "./components/ExcerciseTitle";
 import NowyKoszyk from "./components/koszyk/NowyKoszyk";
@@ -11,6 +10,9 @@ import Ternary from "./components/inne/Ternary";
 import Aktualizacja from "./components/inne/Aktualizacja";
 import Studenci from "./components/studenci/Studenci";
 import StudentManager from "./components/studenci/StudentManager";
+import LicznikEfekt from "./components/efekty/LicznikEfekt";
+import Tytul from "./components/efekty/Tytul";
+import Odliczanie from "./components/efekty/Odliczanie";
 
 function App() {
   return (
@@ -37,6 +39,12 @@ function App() {
       <Studenci></Studenci>
       <ExcerciseTitle excerciseNumber={5.2}></ExcerciseTitle>
       <StudentManager></StudentManager>
+      <ExcerciseTitle excerciseNumber={6.1}></ExcerciseTitle>
+      <LicznikEfekt></LicznikEfekt>
+      <ExcerciseTitle excerciseNumber={6.2}></ExcerciseTitle>
+      <Tytul></Tytul>
+      <ExcerciseTitle excerciseNumber={6.3}></ExcerciseTitle>
+      <Odliczanie></Odliczanie>
     </>
   );
 }

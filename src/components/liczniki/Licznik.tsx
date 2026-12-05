@@ -13,7 +13,7 @@ export default function Licznik(): React.JSX.Element {
           setCounter(counter + 1);
         }}
       >
-        Update counter
+        Dodaj
       </button>
     </div>
   );
