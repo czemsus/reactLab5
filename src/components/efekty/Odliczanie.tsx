@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
 
 export default function Odliczanie() {
-  const [licznik, setLicznik] = useState(15);
+  const [licznik, setLicznik] = useState<number>(15);
   const [isRunning, setIsRunning] = useState<boolean>(false);
 
   useEffect(() => {
     if (!isRunning) return;
-    const id = setInterval(() => {
+    const id: number = setInterval(() => {
       setLicznik((prev) => {
         if (prev <= 0.1) {
           setIsRunning(false);

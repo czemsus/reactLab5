@@ -13,6 +13,8 @@ import StudentManager from "./components/studenci/StudentManager";
 import LicznikEfekt from "./components/efekty/LicznikEfekt";
 import Tytul from "./components/efekty/Tytul";
 import Odliczanie from "./components/efekty/Odliczanie";
+import Komentarz from "./components/produkty/Komentarz";
+import Komentarze from "./components/produkty/Komentarze";
 
 function App() {
   return (
@@ -45,6 +47,18 @@ function App() {
       <Tytul></Tytul>
       <ExcerciseTitle excerciseNumber={6.3}></ExcerciseTitle>
       <Odliczanie></Odliczanie>
+      <ExcerciseTitle excerciseNumber={7.1}></ExcerciseTitle>
+      <Komentarz
+        comment={{
+          id: 1,
+          body: "This is some awesome thinking!",
+          postId: 242,
+          likes: 3,
+          user: { id: 105, username: "emmac", fullName: "Emma Wilson" },
+        }}
+      ></Komentarz>
+      <ExcerciseTitle excerciseNumber={7.2}></ExcerciseTitle>
+      <Komentarze></Komentarze>
     </>
   );
 }

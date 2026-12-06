@@ -1,0 +1,38 @@
+.comment-container {
+  display: flex;
+  margin: 16px;
+  align-items: center;
+  gap: 4px;
+  background-color: #eaeaea;
+  border-radius: 10px;
+  padding: 0px 5px;
+}
+
+.like-btn {
+  all: unset;
+  padding: 6px 10px;
+  border-radius: 1000px;
+  cursor: pointer;
+  align-items: center;
+  gap: 6px;
+}
+
+.like-btn.upvote {
+  margin-left: auto;
+}
+
+.like-btn.upvote:hover,
+.like-btn.upvote.active {
+  color: #1d9bf0;
+  background-color: rgba(29, 155, 240, 0.1);
+}
+
+.like-btn.downvote:hover,
+.like-btn.downvote.active {
+  color: #f4212e;
+  background-color: rgba(244, 33, 46, 0.1);
+}
+
+.like-counter {
+  padding: 10px;
+}
