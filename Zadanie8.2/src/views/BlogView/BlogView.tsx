@@ -1,5 +1,5 @@
-import ArticleCard from "../components/ArticleCard";
-import type { Article } from "./Dodaj";
+import ArticleCard from "../../components/ArticleCard/ArticleCard";
+import type { Article } from "../AddArticleView/AddArticleView";
 
 function getArticles(): Article[] {
   const data: string | null = localStorage.getItem("articles");

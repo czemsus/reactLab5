@@ -1,9 +1,9 @@
 import { createBrowserRouter } from "react-router-dom";
-import Layout from "./components/Layout";
-import Home from "./views/Home";
-import { Dodaj } from "./views/Dodaj";
-import { Blog } from "./views/Blog";
-import { ArticleView } from "./views/ArticleView";
+import Layout from "./components/Layout/Layout";
+import Home from "./views/HomeView/HomeView";
+import { Dodaj } from "./views/AddArticleView/AddArticleView";
+import { Blog } from "./views/BlogView/BlogView";
+import { ArticleView } from "./views/ArticleView/ArticleView";
 
 export const router = createBrowserRouter([
   {

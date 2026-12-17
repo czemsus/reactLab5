@@ -1,5 +1,5 @@
 import { useParams, Link } from "react-router-dom";
-import type { Article } from "./Dodaj";
+import type { Article } from "../AddArticleView/AddArticleView";
 
 export function ArticleView() {
   const { id } = useParams<{ id: string }>();
