@@ -1,5 +1,7 @@
+import Licznik from "./components/Licznik";
+
 function App() {
-  return <h1>Zadanie 8.1</h1>;
+  return <Licznik></Licznik>;
 }
 
 export default App;
