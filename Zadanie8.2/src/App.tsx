@@ -1,5 +1,8 @@
+import { RouterProvider } from "react-router-dom";
+import { router } from "./router";
+
 function App() {
-  return <h1>Zadanie 8.2</h1>;
+  return <RouterProvider router={router}></RouterProvider>;
 }
 
 export default App;
